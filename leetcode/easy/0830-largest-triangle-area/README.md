@@ -38,9 +38,9 @@ Output: 0.50000
 ## Solution
 
 **Language:** Python  
-**Runtime:** 32 ms (beats 88.86%)  
-**Memory:** 19.4 MB (beats 16.84%)  
-**Submitted:** 2026-12-03T06:59:53.520Z  
+**Runtime:** 30 ms (beats 93.77%)  
+**Memory:** 19.3 MB (beats 67.64%)  
+**Submitted:** 2026-12-03T07:00:02.263Z  
 
 ```py
 class Solution:
