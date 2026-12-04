@@ -54,9 +54,9 @@ streamChecker.query("l"); // return True, because 'kl' is in the wordlist
 ## Solution
 
 **Language:** Python  
-**Runtime:** 313 ms (beats 87.85%)  
-**Memory:** 110.7 MB (beats 68.66%)  
-**Submitted:** 2026-12-04T15:50:54.159Z  
+**Runtime:** 331 ms (beats 77.29%)  
+**Memory:** 111 MB (beats 65.49%)  
+**Submitted:** 2026-12-04T15:51:05.211Z  
 
 ```py
 class StreamChecker:
