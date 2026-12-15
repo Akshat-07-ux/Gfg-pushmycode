@@ -32,7 +32,7 @@ Explanation: Vertex 4 is not connected to vertex 0. Therefore, vertex 4 cannot b
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T05:54:05.377Z  
+**Submitted:** 2026-12-15T05:55:19.570Z  
 
 ```py
 from collections import deque
