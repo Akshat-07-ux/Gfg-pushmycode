@@ -14,7 +14,7 @@ class Solution:
 
         right = [1] * n
         for i in range(n - 2, -1, -1):
-            if i + 2 < n and nums[i + 2] - nums[i + 1] == nums[i + 1] - nums[i + 2]:
+            if i + 2 < n and nums[i + 2] - nums[i + 1] == nums[i + 1] - nums[i]:
                 right[i] = right[i + 1] + 1
             else:
                 right[i] = 2
