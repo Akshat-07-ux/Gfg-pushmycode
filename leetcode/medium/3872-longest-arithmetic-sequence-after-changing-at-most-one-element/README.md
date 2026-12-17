@@ -48,9 +48,9 @@ Python3
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.3 MB  
-**Submitted:** 2026-12-17T06:08:59.837Z  
+**Runtime:** 1166 ms (beats 16.57%)  
+**Memory:** 38.8 MB (beats 24.26%)  
+**Submitted:** 2026-12-17T06:09:14.320Z  
 
 ```py
 class Solution:
@@ -69,7 +69,7 @@ class Solution:
 
         right = [1] * n
         for i in range(n - 2, -1, -1):
-            if i + 2 < n and nums[i + 2] - nums[i + 1] == nums[i + 1] - nums[i + 2]:
+            if i + 2 < n and nums[i + 2] - nums[i + 1] == nums[i + 1] - nums[i]:
                 right[i] = right[i + 1] + 1
             else:
                 right[i] = 2
