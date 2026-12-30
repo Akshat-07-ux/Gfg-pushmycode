@@ -35,45 +35,37 @@ Explanation: The minimum total time is 20 + 10 + 30 = 60 minutes.
 
 ## Solution
 
-**Language:** C++  
-**Runtime:** 0.03 s  
+**Language:** Python  
+**Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T05:57:21.067Z  
+**Submitted:** 2026-12-30T05:59:23.681Z  
 
-```cpp
-class Solution {
-  public:
-    int minTime(vector<int>& times) {
-        // code here
+```py
+class Solution:
+    def minTime(self, times: list[int]) -> int:
+        # code here
+        n = len(times)
+        if n == 1:
+            return times[0]
+            
+        times.sort()
+        total = 0
         
-        int n = times.size();
-        sort(times.begin(), times.end());
-        
-        if (n == 1) return times[0];
-        if (n == 2) return times[1];
-        
-        long long ans = 0;
-        int i = n - 1;
-        
-        while (i >= 3) {
-            long long opt1 = times[i] + times[i - 1] + 2LL * times[0];
-            long long opt2 = times[i] + times[0] + 2LL * times[1];
-            ans += min(opt1, opt2);
-            i -= 2;
-        }
-        
-        if (i == 2) {
-            ans += times[0] + times[1] + times[2];
-        } else if (i == 1) {
-            ans += times[1];
-        } else {
-            ans += times[0];
-        }
-        
-        return (int)ans;
-        
-    }
-};
+        while n > 3:
+            opt = times[n - 1] + times[n - 2] + 2 * times[0]
+            
+            optb = times[n - 1] + times[0] + 2 * times[1]
+            
+            total += min(opt, optb)
+            n -= 2
+            
+        if n == 3:
+            total += times[0] + times[1] + times[2]
+            
+        else:
+            total += times[1]
+            
+        return total
 ```
 
 ---
