@@ -36,9 +36,9 @@ Explanation: The minimum total time is 20 + 10 + 30 = 60 minutes.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.02 s  
+**Runtime:** 0.03 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T05:51:21.185Z  
+**Submitted:** 2026-12-30T05:57:21.067Z  
 
 ```cpp
 class Solution {
