@@ -4,44 +4,48 @@
 
 ## Problem
 
-Given an **arr** [] of integers, partition the array into the minimum number of subsequences such that every subsequence is strictly decreasing. Return the minimum number of subsequences required.
+Given an **arr** [] of integers, partition the array into the minimum number of subsequences such that every subsequence is strictly decreasing. Return the minimum number of subsequences required.
+
+ **Note:** A subsequence is formed by deleting zero or more elements from the array without changing the relative order of the remaining elements.
 
  **Examples:** 
 
 ```
 Input: arr[] = [3, 5, 1, 2]
 Output: 2
-Explanation: We partition the array into two strictly decreasing subsequences: [3, 1] and [5, 2].
+Explanation: We can split the array into two subsequences. [3, 1], [5, 2] Both are strictly decreasing subsequence.
 
 ``` ```
 Input: arr[] = [3, 3, 3]
 Output: 3
-Explanation: Since the subsequences must be strictly decreasing, no two equal elements can belong to the same subsequence. Therefore, three subsequences are required: [3], [3] and [3].
+Explanation: We need strictly decreasing subsequences so 3 subsequence is required i.e. [3], [3] and [3].
 
 ```
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.53 s  
+**Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2027-01-01T06:36:32.184Z  
+**Submitted:** 2027-01-01T09:01:52.287Z  
 
 ```py
 from bisect import bisect_right
 class Solution:
-    def minDecreasingSub(self, arr: list[int]) -> int:
+    def minDecreasingSub(self, arr):
         # code here
+        
         tails = []
         for x in arr:
-            idx = bisect_right(tails, x)
-            if idx == len(tails):
+            pos = bisect_right(tails, x)
+            if pos == len(tails):
                 tails.append(x)
                 
             else:
-                tails[idx] = x
+                tails[pos] = x
                 
         return len(tails)
+        
         
 ```
 
