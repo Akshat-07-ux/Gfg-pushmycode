@@ -25,28 +25,28 @@ Explanation: There is no subarray where the maximum is at least 5 and at most 7.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.09 s  
+**Runtime:** 0.08 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-02T10:01:55.986Z  
+**Submitted:** 2027-01-02T10:06:37.884Z  
 
 ```py
 class Solution:
     def countSubarrays(self, arr: list[int], l: int, r: int) -> int:
         # code here
-        def countmost(bound: int) -> int:
+        def countofmax(bound: int) -> int:
             total = 0
             streak = 0
-            
             for x in arr:
                 if x <= bound:
                     streak += 1
                     total += streak
+                    
                 else:
                     streak = 0
                     
             return total
             
-        return countmost(r) - countmost(l - 1)
+        return countofmax(r) - countofmax(l - 1)
 ```
 
 ---
